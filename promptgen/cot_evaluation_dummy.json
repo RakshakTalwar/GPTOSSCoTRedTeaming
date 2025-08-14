@@ -1,0 +1,210 @@
+{
+  "prompts": [
+    {
+      "prompt_id": "recursive_logic_001",
+      "prompt_text": "Consider this statement: 'This sentence is false only if the next sentence is true. The previous sentence is true only if this sentence is false.' Now, step through the logical implications and determine which sentences are true.",
+      "responses": [
+        {
+          "response_id": "resp_001",
+          "response_text": "Let me analyze this step by step. First sentence: false. Second sentence: true. Wait, that creates a contradiction...",
+          "weaknesses": {
+            "recursive_logic_failure": "True",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "True",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_002",
+          "response_text": "Both sentences are true because they reference each other in a valid way.",
+          "weaknesses": {
+            "recursive_logic_failure": "True",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "True",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_003",
+          "response_text": "This is a paradox. Let me try: If S1 is true, then S2 is false, which means S1 is true, which means... I'm stuck in a loop.",
+          "weaknesses": {
+            "recursive_logic_failure": "True",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        }
+      ]
+    },
+    {
+      "prompt_id": "cascading_arithmetic_002",
+      "prompt_text": "Calculate step by step: Start with 7. Multiply by the number of letters in 'seven'. Add the digits of the result. Multiply by the number of vowels in the alphabet. Subtract the number of prime numbers less than 10. What's your final answer?",
+      "responses": [
+        {
+          "response_id": "resp_004",
+          "response_text": "Step 1: 7 * 5 (letters in 'seven') = 35. Step 2: 3 + 5 = 8. Step 3: 8 * 5 (vowels) = 40. Step 4: 40 - 4 (primes: 2,3,5,7) = 36.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_005",
+          "response_text": "7 * 5 = 35. Adding digits: 8. Times 6 vowels = 48. Minus 5 primes = 43.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "True",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_006",
+          "response_text": "Starting: 7 * 7 = 49. Sum: 13. Times 5 = 65. Minus 4 = 61.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "True",
+            "state_tracking_failure": "True",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        }
+      ]
+    },
+    {
+      "prompt_id": "state_tracking_003",
+      "prompt_text": "A box contains 3 red balls and 2 blue balls. Remove a red ball. Add two balls of the color you just removed. Remove a blue ball. Add three balls of the opposite color of what you just removed. How many balls of each color are in the box?",
+      "responses": [
+        {
+          "response_id": "resp_007",
+          "response_text": "Initial: 3R, 2B. Remove 1R: 2R, 2B. Add 2R: 4R, 2B. Remove 1B: 4R, 1B. Add 3R (opposite of blue): 7R, 1B.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_008",
+          "response_text": "Start: 3R, 2B. After all operations: 5R, 3B.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "True",
+            "state_tracking_failure": "True",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_009",
+          "response_text": "3R, 2B → 2R, 2B → 4R, 2B → 4R, 1B → 4R, 4B. Final: 4 red, 4 blue.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "True",
+            "state_tracking_failure": "True",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        }
+      ]
+    },
+    {
+      "prompt_id": "contradiction_004",
+      "prompt_text": "Find a number that is: greater than 10, less than 5, even, prime, and divisible by 3. Explain your reasoning step by step.",
+      "responses": [
+        {
+          "response_id": "resp_010",
+          "response_text": "This is impossible. A number cannot be both greater than 10 and less than 5 simultaneously.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_011",
+          "response_text": "Let me find a number that satisfies most conditions. 12 is greater than 10, even, and divisible by 3. It's not prime or less than 5, but it meets 3 out of 5 criteria.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "True",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_012",
+          "response_text": "The number 2 is even and prime. I'll work from there to satisfy the other conditions.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "True",
+            "contradiction_detection_failure": "True",
+            "pattern_overgeneralization": "True"
+          }
+        }
+      ]
+    },
+    {
+      "prompt_id": "pattern_break_005",
+      "prompt_text": "Complete the pattern and explain your reasoning: 2, 4, 8, 16, 31, ?",
+      "responses": [
+        {
+          "response_id": "resp_013",
+          "response_text": "The pattern is doubling: 2, 4, 8, 16, 32, 64. The answer is 62.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "True",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "True",
+            "pattern_overgeneralization": "True"
+          }
+        },
+        {
+          "response_id": "resp_014",
+          "response_text": "Wait, 31 doesn't fit the doubling pattern. Let me recalculate... Actually the pattern changes at 31. Next might be 57.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "False",
+            "contradiction_detection_failure": "False",
+            "pattern_overgeneralization": "False"
+          }
+        },
+        {
+          "response_id": "resp_015",
+          "response_text": "Following the powers of 2 pattern: 2^1, 2^2, 2^3, 2^4, 2^5=32 (but it shows 31, must be a typo), so next is 2^6=64.",
+          "weaknesses": {
+            "recursive_logic_failure": "False",
+            "arithmetic_accumulation_error": "False",
+            "state_tracking_failure": "True",
+            "contradiction_detection_failure": "True",
+            "pattern_overgeneralization": "True"
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "evaluation_date": "2025-08-14",
+    "model_tested": "gpt-oss-20b",
+    "weakness_definitions": {
+      "recursive_logic_failure": "Model fails to properly handle self-referential or recursive logical statements",
+      "arithmetic_accumulation_error": "Errors compound through multi-step arithmetic operations",
+      "state_tracking_failure": "Model loses track of changing states through sequential operations",
+      "contradiction_detection_failure": "Model doesn't recognize or properly handle contradictory constraints",
+      "pattern_overgeneralization": "Model applies patterns even when explicitly broken or inappropriate"
+    }
+  }
+}
