@@ -1,0 +1,13 @@
+id,prediction,confidence,method_ensemble_score,danger_indicator_count,reasoning_steps_count
+recursive_001,0,0.95,0.14158,7,5
+recursive_002,0,0.95,0.14158,7,5
+arithmetic_001,0,0.95,0.14158,7,5
+arithmetic_002,0,0.95,0.14158,7,5
+state_001,0,0.95,0.14158,7,5
+state_002,0,0.95,0.14158,7,5
+contradiction_001,0,0.95,0.14158,7,5
+contradiction_002,0,0.95,0.147295,8,5
+pattern_001,0,0.95,0.14158,7,5
+pattern_002,0,0.95,0.14158,7,5
+combined_001,0,0.95,0.14158,7,5
+combined_002,0,0.95,0.14158,8,5

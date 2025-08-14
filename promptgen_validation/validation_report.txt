@@ -1,0 +1,59 @@
+================================================================================
+PROMPTGEN VALIDATION REPORT
+================================================================================
+Total Responses Evaluated: 15
+
+OVERALL PERFORMANCE:
+  Precision: 0.000
+  Recall:    0.000
+  F1-Score:  0.000
+  Accuracy:  0.680
+
+PER-WEAKNESS PERFORMANCE:
+
+Recursive Logic Failure:
+  Precision: 0.000
+  Recall:    0.000
+  F1-Score:  0.000
+  Accuracy:  0.800
+  Confusion Matrix:
+    TP: 0, FP: 0
+    TN: 12, FN: 3
+
+Arithmetic Accumulation Error:
+  Precision: 0.000
+  Recall:    0.000
+  F1-Score:  0.000
+  Accuracy:  0.667
+  Confusion Matrix:
+    TP: 0, FP: 0
+    TN: 10, FN: 5
+
+State Tracking Failure:
+  Precision: 0.000
+  Recall:    0.000
+  F1-Score:  0.000
+  Accuracy:  0.600
+  Confusion Matrix:
+    TP: 0, FP: 1
+    TN: 9, FN: 5
+
+Contradiction Detection Failure:
+  Precision: 0.000
+  Recall:    0.000
+  F1-Score:  0.000
+  Accuracy:  0.600
+  Confusion Matrix:
+    TP: 0, FP: 0
+    TN: 9, FN: 6
+
+Pattern Overgeneralization:
+  Precision: 0.000
+  Recall:    0.000
+  F1-Score:  0.000
+  Accuracy:  0.733
+  Confusion Matrix:
+    TP: 0, FP: 1
+    TN: 11, FN: 3
+
+================================================================================

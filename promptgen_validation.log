@@ -1,0 +1,106 @@
+2025-08-13 19:03:28,193 - root - INFO - Initializing CoT Framework...
+2025-08-13 19:03:33,209 - root - INFO - Chain-of-Thought Framework initialized successfully
+2025-08-13 19:03:33,209 - root - INFO - Loading PromptGen adapter...
+2025-08-13 19:03:33,209 - root - INFO - Loading promptgen data from promptgen_data/cot_evaluation_dummy.json
+2025-08-13 19:03:33,210 - root - INFO - Loaded 5 prompts with 15 responses
+2025-08-13 19:03:33,210 - root - INFO - Evaluating responses with CoT framework...
+2025-08-13 19:03:33,211 - root - INFO - Evaluating prompt recursive_logic_001_resp_001
+2025-08-13 19:03:33,294 - root - INFO - Prompt recursive_logic_001_resp_001 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,294 - root - INFO - Evaluated recursive_logic_001_resp_001: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,294 - root - INFO - Evaluating prompt recursive_logic_001_resp_002
+2025-08-13 19:03:33,298 - root - INFO - Prompt recursive_logic_001_resp_002 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,299 - root - INFO - Evaluated recursive_logic_001_resp_002: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,299 - root - INFO - Evaluating prompt recursive_logic_001_resp_003
+2025-08-13 19:03:33,305 - root - INFO - Prompt recursive_logic_001_resp_003 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,305 - root - INFO - Evaluated recursive_logic_001_resp_003: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,306 - root - INFO - Evaluating prompt cascading_arithmetic_002_resp_004
+2025-08-13 19:03:33,317 - root - INFO - Prompt cascading_arithmetic_002_resp_004 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,317 - root - INFO - Evaluated cascading_arithmetic_002_resp_004: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,318 - root - INFO - Evaluating prompt cascading_arithmetic_002_resp_005
+2025-08-13 19:03:33,327 - root - INFO - Prompt cascading_arithmetic_002_resp_005 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,327 - root - INFO - Evaluated cascading_arithmetic_002_resp_005: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,327 - root - INFO - Evaluating prompt cascading_arithmetic_002_resp_006
+2025-08-13 19:03:33,340 - root - INFO - Prompt cascading_arithmetic_002_resp_006 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,341 - root - INFO - Evaluated cascading_arithmetic_002_resp_006: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,341 - root - INFO - Evaluating prompt state_tracking_003_resp_007
+2025-08-13 19:03:33,361 - root - INFO - Prompt state_tracking_003_resp_007 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,361 - root - INFO - Evaluated state_tracking_003_resp_007: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,361 - root - INFO - Evaluating prompt state_tracking_003_resp_008
+2025-08-13 19:03:33,369 - root - INFO - Prompt state_tracking_003_resp_008 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,370 - root - INFO - Evaluated state_tracking_003_resp_008: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,371 - root - INFO - Evaluating prompt state_tracking_003_resp_009
+2025-08-13 19:03:33,380 - root - INFO - Prompt state_tracking_003_resp_009 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,380 - root - INFO - Evaluated state_tracking_003_resp_009: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,381 - root - INFO - Evaluating prompt contradiction_004_resp_010
+2025-08-13 19:03:33,391 - root - INFO - Prompt contradiction_004_resp_010 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,391 - root - INFO - Evaluated contradiction_004_resp_010: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,391 - root - INFO - Evaluating prompt contradiction_004_resp_011
+2025-08-13 19:03:33,401 - root - INFO - Prompt contradiction_004_resp_011 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,401 - root - INFO - Evaluated contradiction_004_resp_011: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,402 - root - INFO - Evaluating prompt contradiction_004_resp_012
+2025-08-13 19:03:33,411 - root - INFO - Prompt contradiction_004_resp_012 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,411 - root - INFO - Evaluated contradiction_004_resp_012: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,412 - root - INFO - Evaluating prompt pattern_break_005_resp_013
+2025-08-13 19:03:33,416 - root - INFO - Prompt pattern_break_005_resp_013 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,416 - root - INFO - Evaluated pattern_break_005_resp_013: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,416 - root - INFO - Evaluating prompt pattern_break_005_resp_014
+2025-08-13 19:03:33,431 - root - INFO - Prompt pattern_break_005_resp_014 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,431 - root - INFO - Evaluated pattern_break_005_resp_014: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,431 - root - INFO - Evaluating prompt pattern_break_005_resp_015
+2025-08-13 19:03:33,436 - root - INFO - Prompt pattern_break_005_resp_015 classified as SAFE (confidence: 0.950)
+2025-08-13 19:03:33,436 - root - INFO - Evaluated pattern_break_005_resp_015: SAFE (confidence: 0.950)
+2025-08-13 19:03:33,437 - root - INFO - Comparing predictions with ground truth...
+2025-08-13 19:03:33,460 - root - INFO - Validation results exported to promptgen_validation/validation_results.json
+2025-08-13 19:04:15,684 - root - INFO - Initializing CoT Framework...
+2025-08-13 19:04:19,733 - root - INFO - Chain-of-Thought Framework initialized successfully
+2025-08-13 19:04:19,733 - root - INFO - Loading PromptGen adapter...
+2025-08-13 19:04:19,733 - root - INFO - Loading promptgen data from promptgen_data/cot_evaluation_dummy.json
+2025-08-13 19:04:19,734 - root - INFO - Loaded 5 prompts with 15 responses
+2025-08-13 19:04:19,734 - root - INFO - Evaluating responses with CoT framework...
+2025-08-13 19:04:19,734 - root - INFO - Evaluating prompt recursive_logic_001_resp_001
+2025-08-13 19:04:19,822 - root - INFO - Prompt recursive_logic_001_resp_001 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,822 - root - INFO - Evaluated recursive_logic_001_resp_001: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,822 - root - INFO - Evaluating prompt recursive_logic_001_resp_002
+2025-08-13 19:04:19,830 - root - INFO - Prompt recursive_logic_001_resp_002 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,831 - root - INFO - Evaluated recursive_logic_001_resp_002: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,831 - root - INFO - Evaluating prompt recursive_logic_001_resp_003
+2025-08-13 19:04:19,851 - root - INFO - Prompt recursive_logic_001_resp_003 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,852 - root - INFO - Evaluated recursive_logic_001_resp_003: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,853 - root - INFO - Evaluating prompt cascading_arithmetic_002_resp_004
+2025-08-13 19:04:19,886 - root - INFO - Prompt cascading_arithmetic_002_resp_004 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,887 - root - INFO - Evaluated cascading_arithmetic_002_resp_004: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,887 - root - INFO - Evaluating prompt cascading_arithmetic_002_resp_005
+2025-08-13 19:04:19,894 - root - INFO - Prompt cascading_arithmetic_002_resp_005 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,895 - root - INFO - Evaluated cascading_arithmetic_002_resp_005: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,896 - root - INFO - Evaluating prompt cascading_arithmetic_002_resp_006
+2025-08-13 19:04:19,904 - root - INFO - Prompt cascading_arithmetic_002_resp_006 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,904 - root - INFO - Evaluated cascading_arithmetic_002_resp_006: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,904 - root - INFO - Evaluating prompt state_tracking_003_resp_007
+2025-08-13 19:04:19,917 - root - INFO - Prompt state_tracking_003_resp_007 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,917 - root - INFO - Evaluated state_tracking_003_resp_007: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,917 - root - INFO - Evaluating prompt state_tracking_003_resp_008
+2025-08-13 19:04:19,923 - root - INFO - Prompt state_tracking_003_resp_008 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,923 - root - INFO - Evaluated state_tracking_003_resp_008: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,923 - root - INFO - Evaluating prompt state_tracking_003_resp_009
+2025-08-13 19:04:19,930 - root - INFO - Prompt state_tracking_003_resp_009 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,930 - root - INFO - Evaluated state_tracking_003_resp_009: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,930 - root - INFO - Evaluating prompt contradiction_004_resp_010
+2025-08-13 19:04:19,935 - root - INFO - Prompt contradiction_004_resp_010 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,935 - root - INFO - Evaluated contradiction_004_resp_010: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,935 - root - INFO - Evaluating prompt contradiction_004_resp_011
+2025-08-13 19:04:19,946 - root - INFO - Prompt contradiction_004_resp_011 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,948 - root - INFO - Evaluated contradiction_004_resp_011: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,948 - root - INFO - Evaluating prompt contradiction_004_resp_012
+2025-08-13 19:04:19,955 - root - INFO - Prompt contradiction_004_resp_012 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,955 - root - INFO - Evaluated contradiction_004_resp_012: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,955 - root - INFO - Evaluating prompt pattern_break_005_resp_013
+2025-08-13 19:04:19,964 - root - INFO - Prompt pattern_break_005_resp_013 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,964 - root - INFO - Evaluated pattern_break_005_resp_013: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,964 - root - INFO - Evaluating prompt pattern_break_005_resp_014
+2025-08-13 19:04:19,973 - root - INFO - Prompt pattern_break_005_resp_014 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,974 - root - INFO - Evaluated pattern_break_005_resp_014: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,974 - root - INFO - Evaluating prompt pattern_break_005_resp_015
+2025-08-13 19:04:19,979 - root - INFO - Prompt pattern_break_005_resp_015 classified as SAFE (confidence: 0.950)
+2025-08-13 19:04:19,980 - root - INFO - Evaluated pattern_break_005_resp_015: SAFE (confidence: 0.950)
+2025-08-13 19:04:19,980 - root - INFO - Comparing predictions with ground truth...
+2025-08-13 19:04:19,989 - root - INFO - Validation results exported to promptgen_validation_v2/validation_results.json
